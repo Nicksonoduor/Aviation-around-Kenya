@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sky)"/>
+  <circle cx="256" cy="212" r="118" fill="url(#sun)" opacity="0.92"/>
+  <path d="M0 328 Q128 290 256 318 T512 308 L512 512 L0 512 Z" fill="#065f46"/>
+  <path d="M0 374 Q165 344 330 372 T512 358 L512 512 L0 512 Z" fill="#020617" opacity="0.88"/>
+  <!-- Kenyan flag horizon ribbon -->
+  <rect x="76" y="424" width="360" height="8" rx="4" fill="#111827"/>
+  <rect x="76" y="435" width="360" height="8" rx="4" fill="#dc2626"/>
+  <rect x="76" y="446" width="360" height="8" rx="4" fill="#16a34a"/>
+  <!-- High-wing bush aircraft silhouette -->
+  <g transform="translate(256, 224)">
+    <path d="M-156 -24 L156 -24 L138 -6 L-138 -6 Z" fill="#f8fafc"/>
+    <path d="M-24 -28 L24 -28 L16 56 L-16 56 Z" fill="#e2e8f0"/>
+    <path d="M-58 46 L58 46 L48 60 L-48 60 Z" fill="#f8fafc"/>
+    <path d="M-5 -52 L5 -52 L8 -28 L-8 -28 Z" fill="#dc2626"/>
+    <circle cx="0" cy="-54" r="10" fill="#fbbf24"/>
+    <rect x="-44" y="-60" width="88" height="5" rx="2.5" fill="#94a3b8" opacity="0.9"/>
+    <path d="M-32 10 L-42 36 M32 10 L42 36" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="-44" cy="40" r="8" fill="#0f172a" stroke="#f8fafc" stroke-width="4"/>
+    <circle cx="44" cy="40" r="8" fill="#0f172a" stroke="#f8fafc" stroke-width="4"/>
+  </g>
+</svg>

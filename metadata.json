@@ -1,0 +1,6 @@
+{
+  "name": "Nairobi Skybound: Bush & Horizon",
+  "description": "3D custom bush-aircraft flight adventure over Nairobi's Uhuru Park, S-Block campus, CBD skyline, and procedurally generated Rift Valley biomes with RPG progression, dynamic quests, and touch/tilt/joystick controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
